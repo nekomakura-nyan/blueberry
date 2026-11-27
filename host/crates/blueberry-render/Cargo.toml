@@ -1,0 +1,9 @@
+[package]
+name = "blueberry-render"
+description = "embedded-graphics renderer for the blueberry-ui display list"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+blueberry-ui = { path = "../blueberry-ui" }
+embedded-graphics = "0.8"

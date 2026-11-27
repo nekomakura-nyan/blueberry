@@ -1,0 +1,8 @@
+[package]
+name = "blueberry-drivers"
+description = "Host-testable drivers for the XIAO ESP32-S3 Round Display"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+blueberry-ui = { path = "../blueberry-ui" }

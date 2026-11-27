@@ -1,0 +1,9 @@
+{
+  "id": "clock",
+  "name": "Clock",
+  "version": "0.1.0",
+  "entry": "main.be",
+  "icon": "icon.bmp",
+  "permissions": ["time"],
+  "min_os": "0.1.0"
+}

@@ -1,0 +1,9 @@
+[package]
+name = "blueberry-pkg"
+description = "Package scanning and permission mapping for blueberry-os"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+blueberry-manifest = { path = "../blueberry-manifest" }
+blueberry-runtime = { path = "../blueberry-runtime" }

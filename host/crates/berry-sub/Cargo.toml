@@ -1,0 +1,7 @@
+[package]
+name = "berry-sub"
+description = "Clean-room Rust implementation of a Berry-compatible scripting subset"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

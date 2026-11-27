@@ -1,0 +1,7 @@
+[package]
+name = "blueberry-manifest"
+description = "Package manifest and minimal JSON parser for blueberry-os"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

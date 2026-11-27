@@ -1,0 +1,33 @@
+[package]
+name = "blueberry-os-firmware"
+version = "0.1.0"
+edition = "2021"
+resolver = "2"
+rust-version = "1.82"
+
+[[bin]]
+name = "blueberry-os"
+path = "src/main.rs"
+harness = false
+
+[profile.dev]
+debug = true
+opt-level = "z"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[dependencies]
+log = "0.4"
+anyhow = "1"
+esp-idf-svc = { version = "0.54", features = ["critical-section", "embassy-time-driver", "embassy-sync"] }
+embassy-time = { version = "0.5", features = ["generic-queue-8"] }
+blueberry-os-core = { path = "../host/crates/blueberry-os-core" }
+berry-sub = { path = "../host/crates/berry-sub" }
+blueberry-ui = { path = "../host/crates/blueberry-ui" }
+
+[build-dependencies]
+embuild = "0.33"

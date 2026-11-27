@@ -1,0 +1,6 @@
+.embuild/
+sdkconfig
+sdkconfig.old
+managed_components/
+components_*.lock
+target/

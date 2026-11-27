@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/berry-sub",
+    "crates/blueberry-os-core",
+    "crates/blueberry-ui",
+    "crates/blueberry-drivers",
+    "crates/blueberry-runtime",
+    "crates/blueberry-manifest",
+    "crates/blueberry-pkg",
+    "crates/blueberry-render",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["kuro"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

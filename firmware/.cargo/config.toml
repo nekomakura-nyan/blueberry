@@ -1,0 +1,19 @@
+[build]
+target = "xtensa-esp32s3-espidf"
+
+[target.'cfg(target_os = "espidf")']
+linker = "ldproxy"
+runner = "espflash flash --monitor"
+rustflags = ["--cfg", "espidf_time64"]
+
+[unstable]
+build-std = ["std", "panic_abort"]
+
+[env]
+MCU = "esp32s3"
+# Adjust if esp-idf-svc 0.54 expects a different IDF release.
+ESP_IDF_VERSION = "v5.5"
+ESP_IDF_TOOLS_INSTALL_DIR = "global"
+# Required when CARGO_TARGET_DIR is outside the crate root (see the
+# esp-idf-sys BUILD-OPTIONS notes). Keeps `cargo metadata` anchored here.
+CARGO_WORKSPACE_DIR = { value = "", relative = true }

@@ -1,0 +1,7 @@
+[package]
+name = "blueberry-ui"
+description = "Minimal retained-mode widget toolkit for blueberry-os"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

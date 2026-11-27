@@ -1,0 +1,7 @@
+[package]
+name = "blueberry-os-core"
+description = "Platform-agnostic kernel primitives for blueberry-os"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

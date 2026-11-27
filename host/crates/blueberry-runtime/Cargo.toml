@@ -1,0 +1,9 @@
+[package]
+name = "blueberry-runtime"
+description = "Berry runtime and native module bindings for blueberry-os"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+berry-sub = { path = "../berry-sub" }
+blueberry-ui = { path = "../blueberry-ui" }
